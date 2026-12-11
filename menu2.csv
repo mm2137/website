@@ -1,0 +1,13 @@
+﻿Number;Pizza name;Ingredients;Price
+1;Margherita;Tomato sauce, mozzarella, basil;$ 9.00
+2;Pepperoni;Tomato sauce, mozzarella, pepperoni;$ 11.00
+3;Hawaiian;Tomato sauce, mozzarella, ham, pineapple;$ 10.00
+4;Vegetarian;Tomato sauce, mozzarella, peppers, mushrooms, olives;$ 10.00
+5;Margherita2;Tomato sauce, mozzarella, basil;$ 9.00
+6;Pepperoni2;Tomato sauce, mozzarella, pepperoni;$ 11.00
+7;Hawaiian2;Tomato sauce, mozzarella, ham, pineapple;$ 10.00
+8;Vegetarian2;Tomato sauce, mozzarella, peppers, mushrooms, olives;$ 10.00
+9;Margherita3;Tomato sauce, mozzarella, basil;$ 9.00
+10;Pepperoni3;Tomato sauce, mozzarella, pepperoni;$ 11.00
+11;Hawaiian3;Tomato sauce, mozzarella, ham, pineapple;$ 10.00
+12;Vegetarian3;Tomato sauce, mozzarella, peppers, mushrooms, olives;$ 10.00
